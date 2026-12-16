@@ -1,0 +1,47 @@
+
+DATA PROFILING REPORT
+=====================
+
+Project: Data Engineering Internship - Day 1
+Task: Profile Source Data
+
+1. INPUT DETAILS
+----------------
+Input File: practice-data.csv
+Working File: practice-data-working.csv
+Total Records: 160
+Total Columns: 6
+
+2. DATA QUALITY CHECKS
+----------------------
+Check 1: event_id Uniqueness
+Result: No duplicate event_id values found.
+Status: Passed
+
+Check 2: order_id Uniqueness
+Result: No duplicate order_id values found.
+Status: Passed
+
+Check 3: updated_at Timestamp Format
+Expected Format: YYYY-MM-DDTHH:MM:SSZ
+Result: No invalid timestamps found.
+Status: Passed
+
+3. SUMMARY
+----------
+Total Records Profiled: 160
+Duplicate event_id: 0
+Duplicate order_id: 0
+Invalid Timestamps: 0
+
+4. LIMITATIONS
+--------------
+Only event_id uniqueness, order_id uniqueness,
+and updated_at timestamp format were checked.
+Other fields require additional validation.
+
+5. CONCLUSION
+-------------
+The initial data profiling checks completed successfully.
+No duplicate identifiers or invalid timestamps
+were observed in the working copy.

@@ -1,0 +1,6 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid records should be processed,Valid input received,PASS,Terminal output: Valid input received
+T02,Missing or empty input,Missing input should be detected,Missing input detected,PASS,Terminal output: Missing input detected
+T03,Constraint violation,Duplicate event_id should be detected,Duplicate event_id detected,PASS,Terminal output: Duplicate event_id detected
+
